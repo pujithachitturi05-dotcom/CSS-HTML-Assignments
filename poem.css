@@ -1,0 +1,43 @@
+/* Qs1: Set background color to wheat */
+body {
+    background-color: wheat;
+    font-family: Georgia; /* Qs5 */
+}
+
+/* Qs2, Qs4, Qs3, Qs9: Poem color, center align, line height */
+p {
+    color: red; /* Qs4 (overrides Qs2) */
+    text-align: center; /* Qs3 */
+    line-height: 30px; /* Qs9 */
+}
+
+/* Qs3 & Qs4: Headings and poet name */
+h1, h3, h4 {
+    text-align: center;
+}
+
+h3 {
+    color: black; /* Qs4 */
+}
+
+/* Qs6: Wikipedia link green (RGB) and no underline */
+a {
+    color: rgb(0, 128, 0);
+    text-decoration: none;
+}
+
+/* Qs7: Button colors */
+button {
+    background-color: white;
+    color: blueviolet;
+}
+
+/* Qs8: textarea font color black */
+textarea {
+    color: #000000; /* hex code for black */
+}
+
+/* Qs10: underline only the word Ozymandias */
+.underline-word {
+    text-decoration: underline;
+}

@@ -1,0 +1,71 @@
+/* Qs2: Universal selector - center all text */
+* {
+    text-align: center;
+}
+
+/* Qs1: h1 with id mainTopic */
+#mainTopic {
+    color: blue;
+}
+
+/* Qs3: All heading tags font Georgia */
+h1, h3, h5 {
+    font-family: Georgia;
+}
+
+/* Qs4: Paragraphs white text & cornflower background 
+   (without using p selector directly) */
+body p {
+    color: white;
+    background-color: cornflowerblue;
+}
+
+/* Qs5: Buttons inside div */
+div button {
+    background-color: purple;
+    color: azure;
+}
+
+/* Qs6: Button hover effect */
+button:hover {
+    background-color: yellow;
+}
+
+/* Qs7: Odd numbered paragraphs yellow */
+p:nth-child(odd) {
+    color: yellow;
+}
+
+/* Qs8: First letter of h1 red */
+h1::first-letter {
+    color: red;
+}
+
+/* Qs9: Checkbox label dark green when checked */
+input[type="checkbox"]:checked + label {
+    color: darkgreen;
+}
+
+/* ------------------- */
+/* Qs10: Specificity order (least to most) */
+
+/* 1. Element selector */
+h1 {
+    color: gray;
+}
+
+/* 2. Class selector */
+.main {
+    color: orange;
+}
+
+/* 3. Descendant selector */
+div .main {
+    color: purple;
+}
+
+/* 4. ID selector (most specific) */
+#mainContent {
+    color: black;
+}
+
